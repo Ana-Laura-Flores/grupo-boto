@@ -48,3 +48,42 @@ document.addEventListener('keydown', function(event) {
         cerrarLightbox();
     }
 });
+
+// Modal éxito formulario
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const params = new URLSearchParams(window.location.search);
+
+    const modal = document.getElementById("successModal");
+    const closeBtn = document.getElementById("closeModal");
+
+    if (
+        modal &&
+        closeBtn &&
+        params.get("enviado") === "ok"
+    ) {
+
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+
+    }
+
+    if(closeBtn){
+
+   closeBtn.addEventListener("click", () => {
+
+    modal.classList.remove("flex");
+    modal.classList.add("hidden");
+
+    history.replaceState(
+        {},
+        "",
+        window.location.pathname + "#contacto"
+    );
+
+});
+
+    }
+
+});

@@ -432,7 +432,9 @@
                             <span class="flex items-center justify-center w-8 h-8 bg-white/5 border border-white/10 text-boto-champagne transition-colors duration-300 group-hover:bg-boto-champagne group-hover:text-boto-azulOscuro">
                                 <i class="fa-solid fa-phone text-xs" aria-hidden="true"></i>
                             </span>
-                            <a href="tel:+541150075234" class="hover:text-boto-champagne transition-colors">
+                              <a href="https://wa.me/5491150075234?text=Hola%20Grupo%20Boto,%20quisiera%20solicitar%20un%20presupuesto."
+            target="_blank"
+rel="noopener noreferrer" class="hover:text-boto-champagne transition-colors">
                                 +54 11 5007 5234
                             </a>
                         </p>
@@ -440,8 +442,8 @@
                             <span class="flex items-center justify-center w-8 h-8 bg-white/5 border border-white/10 text-boto-champagne transition-colors duration-300 group-hover:bg-boto-champagne group-hover:text-boto-azulOscuro">
                                 <i class="fa-solid fa-envelope text-xs" aria-hidden="true"></i>
                             </span>
-                            <a href="mailto:info@grupoboto.com" class="hover:text-boto-champagne transition-colors">
-                                info@grupoboto.com
+                            <a href="mailto:info@grupoboto.com.ar" class="hover:text-boto-champagne transition-colors">
+                                info@grupoboto.com.ar
                             </a>
                         </p>
                     </address>
@@ -458,7 +460,7 @@
 
                 <!-- Formulario -->
                 <div class="w-full lg:w-2/3 backdrop-blur-md bg-white/[0.02] border border-white/10 p-8 md:p-10 rounded-none shadow-2xl">
-                    <form action="https://formspree.io/f/TU_ID_AQUI" method="POST" class="space-y-6">
+                  <form action="enviar.php" method="POST" class="space-y-6">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                             <div>
                                 <label for="nombre" class="block text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-2">
@@ -497,6 +499,59 @@
             </div>
         </section>
 
+        <!-- Modal éxito -->
+
+<div
+id="successModal"
+
+class="fixed inset-0
+bg-black/70
+backdrop-blur-sm
+hidden
+items-center
+justify-center
+z-[9999]
+p-6">
+
+    <div class="bg-white max-w-md w-full p-10 shadow-2xl border border-slate-200 text-center">
+
+        <div class="mb-6">
+
+            <i class="fa-solid fa-circle-check text-5xl text-boto-champagne"></i>
+
+        </div>
+
+        <p class="text-boto-champagne text-[10px] font-bold uppercase tracking-[0.3em] mb-3">
+
+            Mensaje enviado
+
+        </p>
+
+        <h3 class="text-2xl font-bold text-boto-azul mb-4">
+
+            Gracias por contactarnos
+
+        </h3>
+
+        <p class="text-slate-500 text-sm leading-relaxed mb-8">
+
+            Recibimos tu consulta correctamente. Nuestro equipo se comunicará a la brevedad.
+
+        </p>
+
+        <button
+        id="closeModal"
+
+        class="bg-boto-champagne hover:bg-boto-azul text-boto-azul hover:text-white px-8 py-3 text-xs font-bold uppercase tracking-widest transition-all duration-300">
+
+            Cerrar
+
+        </button>
+
+    </div>
+
+</div>
+
         <!-- Botón flotante WhatsApp -->
         <a href="https://wa.me/5491150075234" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 flex items-center gap-3 bg-boto-azulOscuro border border-boto-champagne/40 pl-4 pr-5 py-3 rounded-none shadow-2xl transition-all duration-300 hover:border-boto-champagne hover:-translate-y-0.5 group" aria-label="Chatear por WhatsApp">
             <div class="relative flex items-center justify-center">
@@ -512,6 +567,6 @@
                 </span>
             </div>
         </a>
-
+ <script src="script.js"></script>
     </body>
 </html>
